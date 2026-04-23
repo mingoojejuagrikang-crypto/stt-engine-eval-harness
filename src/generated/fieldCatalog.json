@@ -1,0 +1,333 @@
+{
+  "generatedAt": "2026-04-23T03:02:34.634458Z",
+  "workbookPath": "/Users/kangmingoo/Downloads/2025_노지감귤 생육데이터.xlsx",
+  "legacyZipPaths": [
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 4.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21.zip"
+  ],
+  "fields": [
+    {
+      "key": "treeNo",
+      "label": "조사나무",
+      "sheets": [
+        "비대조사",
+        "품질조사"
+      ],
+      "kind": "integer",
+      "direct": true,
+      "summary": {
+        "count": 1620,
+        "min": 1.0,
+        "p25": 1.0,
+        "median": 2.0,
+        "p75": 3.0,
+        "max": 3.0
+      },
+      "legacyFieldKeys": [
+        "treeNo"
+      ]
+    },
+    {
+      "key": "fruitNo",
+      "label": "조사과실",
+      "sheets": [
+        "비대조사",
+        "품질조사"
+      ],
+      "kind": "integer",
+      "direct": true,
+      "summary": {
+        "count": 1620,
+        "min": 1.0,
+        "p25": 2.0,
+        "median": 3.0,
+        "p75": 4.0,
+        "max": 5.0
+      },
+      "legacyFieldKeys": [
+        "fruitNo"
+      ]
+    },
+    {
+      "key": "width",
+      "label": "횡경",
+      "sheets": [
+        "비대조사",
+        "품질조사"
+      ],
+      "kind": "decimal",
+      "direct": true,
+      "summary": {
+        "count": 1580,
+        "min": 6.6,
+        "p25": 46.27,
+        "median": 51.45,
+        "p75": 56.6,
+        "max": 86.8
+      },
+      "legacyFieldKeys": [
+        "width"
+      ]
+    },
+    {
+      "key": "height",
+      "label": "종경",
+      "sheets": [
+        "비대조사",
+        "품질조사"
+      ],
+      "kind": "decimal",
+      "direct": true,
+      "summary": {
+        "count": 1580,
+        "min": 30.4,
+        "p25": 38.4,
+        "median": 41.3,
+        "p75": 45.8,
+        "max": 69.4
+      },
+      "legacyFieldKeys": [
+        "height"
+      ]
+    },
+    {
+      "key": "fruitWeight",
+      "label": "과중",
+      "sheets": [
+        "품질조사"
+      ],
+      "kind": "decimal",
+      "direct": true,
+      "summary": {
+        "count": 710,
+        "min": 27.0,
+        "p25": 49.32,
+        "median": 62.35,
+        "p75": 81.72,
+        "max": 228.9
+      },
+      "legacyFieldKeys": []
+    },
+    {
+      "key": "peelWeight",
+      "label": "과피중",
+      "sheets": [
+        "품질조사"
+      ],
+      "kind": "decimal",
+      "direct": true,
+      "summary": {
+        "count": 710,
+        "min": 5.5,
+        "p25": 9.0,
+        "median": 11.5,
+        "p75": 16.0,
+        "max": 76.0
+      },
+      "legacyFieldKeys": []
+    },
+    {
+      "key": "peelThicknessX4",
+      "label": "과피두께x4",
+      "sheets": [
+        "품질조사"
+      ],
+      "kind": "decimal",
+      "direct": true,
+      "summary": {
+        "count": 710,
+        "min": 5.1,
+        "p25": 7.7,
+        "median": 8.8,
+        "p75": 10.1,
+        "max": 16.1
+      },
+      "legacyFieldKeys": []
+    },
+    {
+      "key": "brix",
+      "label": "당도",
+      "sheets": [
+        "품질조사"
+      ],
+      "kind": "decimal",
+      "direct": true,
+      "summary": {
+        "count": 710,
+        "min": 7.2,
+        "p25": 9.2,
+        "median": 10.8,
+        "p75": 12.4,
+        "max": 16.4
+      },
+      "legacyFieldKeys": []
+    },
+    {
+      "key": "titration",
+      "label": "적정",
+      "sheets": [
+        "품질조사"
+      ],
+      "kind": "decimal",
+      "direct": true,
+      "summary": {
+        "count": 710,
+        "min": 0.84,
+        "p25": 1.44,
+        "median": 2.1,
+        "p75": 2.84,
+        "max": 6.15
+      },
+      "legacyFieldKeys": []
+    },
+    {
+      "key": "coloration",
+      "label": "착색",
+      "sheets": [
+        "품질조사"
+      ],
+      "kind": "decimal",
+      "direct": true,
+      "summary": {
+        "count": 347,
+        "min": -4.44,
+        "p25": 25.01,
+        "median": 32.0,
+        "p75": 34.52,
+        "max": 39.46
+      },
+      "legacyFieldKeys": []
+    },
+    {
+      "key": "nondestructive",
+      "label": "비파괴",
+      "sheets": [
+        "품질조사"
+      ],
+      "kind": "decimal",
+      "direct": true,
+      "summary": {
+        "count": 710,
+        "min": 7.3,
+        "p25": 9.8,
+        "median": 11.1,
+        "p75": 12.4,
+        "max": 17.3
+      },
+      "legacyFieldKeys": []
+    },
+    {
+      "key": "remark",
+      "label": "비고",
+      "sheets": [
+        "비대조사",
+        "품질조사"
+      ],
+      "kind": "text",
+      "direct": true,
+      "summary": {
+        "count": 11,
+        "examples": [
+          "샘플변경",
+          "샘플변경",
+          "샘플변경",
+          "샘플변경",
+          "샘플변경"
+        ]
+      },
+      "legacyFieldKeys": [
+        "remark"
+      ]
+    },
+    {
+      "key": "peelThickness",
+      "label": "과피두께",
+      "kind": "decimal",
+      "direct": false,
+      "sheets": [
+        "품질조사"
+      ],
+      "summary": {
+        "computed": true
+      },
+      "legacyFieldKeys": []
+    },
+    {
+      "key": "acidContent",
+      "label": "산함량",
+      "kind": "decimal",
+      "direct": false,
+      "sheets": [
+        "품질조사"
+      ],
+      "summary": {
+        "computed": true
+      },
+      "legacyFieldKeys": []
+    },
+    {
+      "key": "sugarAcidRatio",
+      "label": "당산도",
+      "kind": "decimal",
+      "direct": false,
+      "sheets": [
+        "품질조사"
+      ],
+      "summary": {
+        "computed": true
+      },
+      "legacyFieldKeys": []
+    }
+  ],
+  "workbookSummary": {
+    "path": "/Users/kangmingoo/Downloads/2025_노지감귤 생육데이터.xlsx",
+    "sheets": [
+      {
+        "title": "비대조사",
+        "rowCount": 900,
+        "headers": [
+          "조사일자",
+          "기준일자",
+          "농가명",
+          "라벨",
+          "처리",
+          "조사나무",
+          "조사과실",
+          "횡경",
+          "종경",
+          "비고"
+        ]
+      },
+      {
+        "title": "품질조사",
+        "rowCount": 720,
+        "headers": [
+          "조사일자",
+          "기준일자",
+          "농가명",
+          "라벨",
+          "처리구",
+          "조사나무",
+          "조사과실",
+          "횡경",
+          "종경",
+          "과중",
+          "과피중",
+          "과피두께x4",
+          "과피두께",
+          "당도",
+          "적정",
+          "산함량",
+          "당산도",
+          "착색",
+          "비파괴",
+          "비고"
+        ]
+      }
+    ]
+  }
+}

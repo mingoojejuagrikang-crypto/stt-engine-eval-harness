@@ -1,0 +1,247 @@
+{
+  "generatedAt": "2026-04-23T03:02:34.634458Z",
+  "workbookPath": "/Users/kangmingoo/Downloads/2025_노지감귤 생육데이터.xlsx",
+  "legacyZipPaths": [
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 4.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21.zip"
+  ],
+  "archiveSummary": {
+    "archivesProvided": 6,
+    "duplicateArchivesRemoved": 1,
+    "duplicateLogsRemoved": 76,
+    "uniqueLogCount": 347,
+    "archiveDetails": [
+      {
+        "archive": "voice-logs-2026-04-17 2.zip",
+        "digest": "89d1af42cbfd34fc9d2a4027a6c27e7ee6e523e8ae4a69f4d51ce6a6c3dac55b",
+        "logCount": 64,
+        "exportedAt": "2026-04-17T01:29:58.288Z"
+      },
+      {
+        "archive": "voice-logs-2026-04-17 4.zip",
+        "digest": "c0604cb15ffc58a34d420d71be35d582963d14eaf4f9f7f391b80cd2864609bc",
+        "logCount": 51,
+        "exportedAt": "2026-04-17T06:39:22.400Z"
+      },
+      {
+        "archive": "voice-logs-2026-04-20 2.zip",
+        "digest": "4fabddcd6751708ecccf6ffec256db722d259a5053a8873a31c882f71acc2df2",
+        "logCount": 82,
+        "exportedAt": "2026-04-20T05:22:11.402Z"
+      },
+      {
+        "archive": "voice-logs-2026-04-21 2.zip",
+        "digest": "0eee38bea7e70dcbafd3fb54b989177c059274263d8e8657b2145d370ebadf22",
+        "logCount": 150,
+        "exportedAt": "2026-04-21T06:23:14.787Z"
+      },
+      {
+        "archive": "voice-logs-2026-04-21.zip",
+        "digest": "266143fa8810bf990c6bf7640d49256d82c9fa7b3439dd61fcfa224cbc7a820a",
+        "logCount": 76,
+        "exportedAt": "2026-04-21T05:18:26.179Z"
+      }
+    ]
+  },
+  "logSummary": {
+    "fieldCounts": {
+      "treeNo": 32,
+      "fruitNo": 42,
+      "width": 128,
+      "height": 112,
+      "acidContentLegacy": 1,
+      "remark": 2
+    },
+    "correctedCounts": {
+      "height": 6,
+      "treeNo": 1,
+      "width": 5
+    }
+  },
+  "samplePhraseFallbacks": [
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경이 111.1",
+      "expectedValue": "111.1",
+      "canonicalUtterance": "횡경 111.1",
+      "source": "legacy_log",
+      "count": 6
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경이 155.5",
+      "expectedValue": "155.5",
+      "canonicalUtterance": "횡경 155.5",
+      "source": "legacy_log",
+      "count": 6
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "과실 일",
+      "expectedValue": "1",
+      "canonicalUtterance": "조사과실 1",
+      "source": "legacy_log",
+      "count": 5
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경이 155.5",
+      "expectedValue": "155.5",
+      "canonicalUtterance": "종경 155.5",
+      "source": "legacy_log",
+      "count": 5
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 33.3",
+      "expectedValue": "33.3",
+      "canonicalUtterance": "횡경 33.3",
+      "source": "legacy_log",
+      "count": 5
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경이 133.3",
+      "expectedValue": "133.3",
+      "canonicalUtterance": "횡경 133.3",
+      "source": "legacy_log",
+      "count": 5
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "과실 오",
+      "expectedValue": "5",
+      "canonicalUtterance": "조사과실 5",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 188.8",
+      "expectedValue": "188.8",
+      "canonicalUtterance": "종경 188.8",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 44.4",
+      "expectedValue": "44.4",
+      "canonicalUtterance": "종경 44.4",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 66.6",
+      "expectedValue": "66.6",
+      "canonicalUtterance": "종경 66.6",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경이 12.2",
+      "expectedValue": "12.2",
+      "canonicalUtterance": "종경 12.2",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 111.1",
+      "expectedValue": "111.1",
+      "canonicalUtterance": "횡경 111.1",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 122.2",
+      "expectedValue": "122.2",
+      "canonicalUtterance": "횡경 122.2",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 144.4",
+      "expectedValue": "144.4",
+      "canonicalUtterance": "횡경 144.4",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 188.8",
+      "expectedValue": "188.8",
+      "canonicalUtterance": "횡경 188.8",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 211.1",
+      "expectedValue": "211.1",
+      "canonicalUtterance": "횡경 211.1",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 55.5",
+      "expectedValue": "55.5",
+      "canonicalUtterance": "횡경 55.5",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 88.8",
+      "expectedValue": "88.8",
+      "canonicalUtterance": "횡경 88.8",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경백",
+      "expectedValue": "100",
+      "canonicalUtterance": "횡경 100",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경이 144.4",
+      "expectedValue": "144.4",
+      "canonicalUtterance": "횡경 144.4",
+      "source": "legacy_log",
+      "count": 4
+    }
+  ]
+}

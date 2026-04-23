@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-04-23T03:02:34.634458Z",
+  "workbookPath": "/Users/kangmingoo/Downloads/2025_노지감귤 생육데이터.xlsx",
+  "legacyZipPaths": [
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 4.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21.zip"
+  ],
+  "digitWords": {
+    "0": [
+      "공",
+      "영",
+      "빵"
+    ],
+    "1": [
+      "일",
+      "한",
+      "하나"
+    ],
+    "2": [
+      "이",
+      "두",
+      "둘"
+    ],
+    "3": [
+      "삼",
+      "세",
+      "셋"
+    ],
+    "4": [
+      "사",
+      "네",
+      "넷"
+    ],
+    "5": [
+      "오",
+      "다섯"
+    ],
+    "6": [
+      "육",
+      "유",
+      "여섯"
+    ],
+    "7": [
+      "칠",
+      "일곱"
+    ],
+    "8": [
+      "팔",
+      "여덟"
+    ],
+    "9": [
+      "구",
+      "아홉"
+    ]
+  },
+  "pointWords": [
+    "점",
+    "쩜",
+    "소수점"
+  ],
+  "signWords": {
+    "positive": [
+      "플러스"
+    ],
+    "negative": [
+      "마이너스",
+      "음수"
+    ]
+  },
+  "unitWords": {
+    "10": [
+      "십"
+    ],
+    "100": [
+      "백"
+    ],
+    "1000": [
+      "천"
+    ]
+  }
+}

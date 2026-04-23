@@ -1,0 +1,64 @@
+:root {
+  --ink: #1f1a14;
+  --muted: #72614d;
+  --panel: rgba(255, 252, 246, 0.96);
+  --line: rgba(103, 82, 55, 0.16);
+  --accent: #d97917;
+  --shadow-soft: 0 14px 32px rgba(78, 58, 36, 0.08);
+  font-family:
+    "Pretendard Variable",
+    "Apple SD Gothic Neo",
+    "Noto Sans KR",
+    sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top, rgba(255, 204, 127, 0.24), transparent 28%),
+    linear-gradient(180deg, #f6efe2 0%, #fbf7ef 50%, #f4efe7 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family:
+    "Pretendard Variable",
+    "Apple SD Gothic Neo",
+    "Noto Sans KR",
+    sans-serif;
+  color: var(--ink);
+}
+
+h1 {
+  font-size: clamp(32px, 6vw, 56px);
+  line-height: 0.98;
+}
+
+h2 {
+  font-size: 22px;
+}
+
+h3 {
+  font-size: 18px;
+}
+
+a {
+  color: inherit;
+}

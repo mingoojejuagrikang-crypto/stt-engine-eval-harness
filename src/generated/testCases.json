@@ -1,0 +1,872 @@
+{
+  "generatedAt": "2026-04-23T03:02:34.634458Z",
+  "workbookPath": "/Users/kangmingoo/Downloads/2025_노지감귤 생육데이터.xlsx",
+  "legacyZipPaths": [
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 4.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21.zip"
+  ],
+  "cases": [
+    {
+      "id": "core_treeNo_low",
+      "category": "core_numeric",
+      "fieldKey": "treeNo",
+      "fieldName": "조사나무",
+      "canonicalUtterance": "조사나무 1",
+      "expectedFieldName": "조사나무",
+      "expectedValue": 1,
+      "expectedValueText": "1",
+      "source": "workbook",
+      "meta": {
+        "bucket": "low",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_treeNo_median",
+      "category": "core_numeric",
+      "fieldKey": "treeNo",
+      "fieldName": "조사나무",
+      "canonicalUtterance": "조사나무 2",
+      "expectedFieldName": "조사나무",
+      "expectedValue": 2,
+      "expectedValueText": "2",
+      "source": "workbook",
+      "meta": {
+        "bucket": "median",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_treeNo_high",
+      "category": "core_numeric",
+      "fieldKey": "treeNo",
+      "fieldName": "조사나무",
+      "canonicalUtterance": "조사나무 3",
+      "expectedFieldName": "조사나무",
+      "expectedValue": 3,
+      "expectedValueText": "3",
+      "source": "workbook",
+      "meta": {
+        "bucket": "high",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_fruitNo_low",
+      "category": "core_numeric",
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "canonicalUtterance": "조사과실 2",
+      "expectedFieldName": "조사과실",
+      "expectedValue": 2,
+      "expectedValueText": "2",
+      "source": "workbook",
+      "meta": {
+        "bucket": "low",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_fruitNo_median",
+      "category": "core_numeric",
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "canonicalUtterance": "조사과실 3",
+      "expectedFieldName": "조사과실",
+      "expectedValue": 3,
+      "expectedValueText": "3",
+      "source": "workbook",
+      "meta": {
+        "bucket": "median",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_fruitNo_high",
+      "category": "core_numeric",
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "canonicalUtterance": "조사과실 4",
+      "expectedFieldName": "조사과실",
+      "expectedValue": 4,
+      "expectedValueText": "4",
+      "source": "workbook",
+      "meta": {
+        "bucket": "high",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_width_low",
+      "category": "core_numeric",
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "canonicalUtterance": "횡경 46.27",
+      "expectedFieldName": "횡경",
+      "expectedValue": 46.27,
+      "expectedValueText": "46.27",
+      "source": "workbook",
+      "meta": {
+        "bucket": "low",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_width_median",
+      "category": "core_numeric",
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "canonicalUtterance": "횡경 51.45",
+      "expectedFieldName": "횡경",
+      "expectedValue": 51.45,
+      "expectedValueText": "51.45",
+      "source": "workbook",
+      "meta": {
+        "bucket": "median",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_width_high",
+      "category": "core_numeric",
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "canonicalUtterance": "횡경 56.6",
+      "expectedFieldName": "횡경",
+      "expectedValue": 56.6,
+      "expectedValueText": "56.6",
+      "source": "workbook",
+      "meta": {
+        "bucket": "high",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_height_low",
+      "category": "core_numeric",
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "canonicalUtterance": "종경 38.4",
+      "expectedFieldName": "종경",
+      "expectedValue": 38.4,
+      "expectedValueText": "38.4",
+      "source": "workbook",
+      "meta": {
+        "bucket": "low",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_height_median",
+      "category": "core_numeric",
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "canonicalUtterance": "종경 41.3",
+      "expectedFieldName": "종경",
+      "expectedValue": 41.3,
+      "expectedValueText": "41.3",
+      "source": "workbook",
+      "meta": {
+        "bucket": "median",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_height_high",
+      "category": "core_numeric",
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "canonicalUtterance": "종경 45.8",
+      "expectedFieldName": "종경",
+      "expectedValue": 45.8,
+      "expectedValueText": "45.8",
+      "source": "workbook",
+      "meta": {
+        "bucket": "high",
+        "sheetScope": [
+          "비대조사",
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_fruitWeight_low",
+      "category": "core_numeric",
+      "fieldKey": "fruitWeight",
+      "fieldName": "과중",
+      "canonicalUtterance": "과중 49.32",
+      "expectedFieldName": "과중",
+      "expectedValue": 49.32,
+      "expectedValueText": "49.32",
+      "source": "workbook",
+      "meta": {
+        "bucket": "low",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_fruitWeight_median",
+      "category": "core_numeric",
+      "fieldKey": "fruitWeight",
+      "fieldName": "과중",
+      "canonicalUtterance": "과중 62.35",
+      "expectedFieldName": "과중",
+      "expectedValue": 62.35,
+      "expectedValueText": "62.35",
+      "source": "workbook",
+      "meta": {
+        "bucket": "median",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_fruitWeight_high",
+      "category": "core_numeric",
+      "fieldKey": "fruitWeight",
+      "fieldName": "과중",
+      "canonicalUtterance": "과중 81.72",
+      "expectedFieldName": "과중",
+      "expectedValue": 81.72,
+      "expectedValueText": "81.72",
+      "source": "workbook",
+      "meta": {
+        "bucket": "high",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_peelWeight_low",
+      "category": "core_numeric",
+      "fieldKey": "peelWeight",
+      "fieldName": "과피중",
+      "canonicalUtterance": "과피중 9",
+      "expectedFieldName": "과피중",
+      "expectedValue": 9.0,
+      "expectedValueText": "9",
+      "source": "workbook",
+      "meta": {
+        "bucket": "low",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_peelWeight_median",
+      "category": "core_numeric",
+      "fieldKey": "peelWeight",
+      "fieldName": "과피중",
+      "canonicalUtterance": "과피중 11.5",
+      "expectedFieldName": "과피중",
+      "expectedValue": 11.5,
+      "expectedValueText": "11.5",
+      "source": "workbook",
+      "meta": {
+        "bucket": "median",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_peelWeight_high",
+      "category": "core_numeric",
+      "fieldKey": "peelWeight",
+      "fieldName": "과피중",
+      "canonicalUtterance": "과피중 16",
+      "expectedFieldName": "과피중",
+      "expectedValue": 16.0,
+      "expectedValueText": "16",
+      "source": "workbook",
+      "meta": {
+        "bucket": "high",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_peelThicknessX4_low",
+      "category": "core_numeric",
+      "fieldKey": "peelThicknessX4",
+      "fieldName": "과피두께x4",
+      "canonicalUtterance": "과피두께x4 7.7",
+      "expectedFieldName": "과피두께x4",
+      "expectedValue": 7.7,
+      "expectedValueText": "7.7",
+      "source": "workbook",
+      "meta": {
+        "bucket": "low",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_peelThicknessX4_median",
+      "category": "core_numeric",
+      "fieldKey": "peelThicknessX4",
+      "fieldName": "과피두께x4",
+      "canonicalUtterance": "과피두께x4 8.8",
+      "expectedFieldName": "과피두께x4",
+      "expectedValue": 8.8,
+      "expectedValueText": "8.8",
+      "source": "workbook",
+      "meta": {
+        "bucket": "median",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_peelThicknessX4_high",
+      "category": "core_numeric",
+      "fieldKey": "peelThicknessX4",
+      "fieldName": "과피두께x4",
+      "canonicalUtterance": "과피두께x4 10.1",
+      "expectedFieldName": "과피두께x4",
+      "expectedValue": 10.1,
+      "expectedValueText": "10.1",
+      "source": "workbook",
+      "meta": {
+        "bucket": "high",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_brix_low",
+      "category": "core_numeric",
+      "fieldKey": "brix",
+      "fieldName": "당도",
+      "canonicalUtterance": "당도 9.2",
+      "expectedFieldName": "당도",
+      "expectedValue": 9.2,
+      "expectedValueText": "9.2",
+      "source": "workbook",
+      "meta": {
+        "bucket": "low",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_brix_median",
+      "category": "core_numeric",
+      "fieldKey": "brix",
+      "fieldName": "당도",
+      "canonicalUtterance": "당도 10.8",
+      "expectedFieldName": "당도",
+      "expectedValue": 10.8,
+      "expectedValueText": "10.8",
+      "source": "workbook",
+      "meta": {
+        "bucket": "median",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_brix_high",
+      "category": "core_numeric",
+      "fieldKey": "brix",
+      "fieldName": "당도",
+      "canonicalUtterance": "당도 12.4",
+      "expectedFieldName": "당도",
+      "expectedValue": 12.4,
+      "expectedValueText": "12.4",
+      "source": "workbook",
+      "meta": {
+        "bucket": "high",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_titration_low",
+      "category": "core_numeric",
+      "fieldKey": "titration",
+      "fieldName": "적정",
+      "canonicalUtterance": "적정 1.44",
+      "expectedFieldName": "적정",
+      "expectedValue": 1.44,
+      "expectedValueText": "1.44",
+      "source": "workbook",
+      "meta": {
+        "bucket": "low",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_titration_median",
+      "category": "core_numeric",
+      "fieldKey": "titration",
+      "fieldName": "적정",
+      "canonicalUtterance": "적정 2.1",
+      "expectedFieldName": "적정",
+      "expectedValue": 2.1,
+      "expectedValueText": "2.1",
+      "source": "workbook",
+      "meta": {
+        "bucket": "median",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_titration_high",
+      "category": "core_numeric",
+      "fieldKey": "titration",
+      "fieldName": "적정",
+      "canonicalUtterance": "적정 2.84",
+      "expectedFieldName": "적정",
+      "expectedValue": 2.84,
+      "expectedValueText": "2.84",
+      "source": "workbook",
+      "meta": {
+        "bucket": "high",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_coloration_low",
+      "category": "core_numeric",
+      "fieldKey": "coloration",
+      "fieldName": "착색",
+      "canonicalUtterance": "착색 25.01",
+      "expectedFieldName": "착색",
+      "expectedValue": 25.01,
+      "expectedValueText": "25.01",
+      "source": "workbook",
+      "meta": {
+        "bucket": "low",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_coloration_median",
+      "category": "core_numeric",
+      "fieldKey": "coloration",
+      "fieldName": "착색",
+      "canonicalUtterance": "착색 32",
+      "expectedFieldName": "착색",
+      "expectedValue": 32.0,
+      "expectedValueText": "32",
+      "source": "workbook",
+      "meta": {
+        "bucket": "median",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_coloration_high",
+      "category": "core_numeric",
+      "fieldKey": "coloration",
+      "fieldName": "착색",
+      "canonicalUtterance": "착색 34.52",
+      "expectedFieldName": "착색",
+      "expectedValue": 34.52,
+      "expectedValueText": "34.52",
+      "source": "workbook",
+      "meta": {
+        "bucket": "high",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_nondestructive_low",
+      "category": "core_numeric",
+      "fieldKey": "nondestructive",
+      "fieldName": "비파괴",
+      "canonicalUtterance": "비파괴 9.8",
+      "expectedFieldName": "비파괴",
+      "expectedValue": 9.8,
+      "expectedValueText": "9.8",
+      "source": "workbook",
+      "meta": {
+        "bucket": "low",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_nondestructive_median",
+      "category": "core_numeric",
+      "fieldKey": "nondestructive",
+      "fieldName": "비파괴",
+      "canonicalUtterance": "비파괴 11.1",
+      "expectedFieldName": "비파괴",
+      "expectedValue": 11.1,
+      "expectedValueText": "11.1",
+      "source": "workbook",
+      "meta": {
+        "bucket": "median",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "core_nondestructive_high",
+      "category": "core_numeric",
+      "fieldKey": "nondestructive",
+      "fieldName": "비파괴",
+      "canonicalUtterance": "비파괴 12.4",
+      "expectedFieldName": "비파괴",
+      "expectedValue": 12.4,
+      "expectedValueText": "12.4",
+      "source": "workbook",
+      "meta": {
+        "bucket": "high",
+        "sheetScope": [
+          "품질조사"
+        ]
+      }
+    },
+    {
+      "id": "alias_1",
+      "category": "alias_stress",
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "canonicalUtterance": "변경이 111.1",
+      "expectedFieldName": "횡경",
+      "expectedValue": 111.1,
+      "expectedValueText": "111.1",
+      "source": "legacy_log",
+      "meta": {
+        "count": 6,
+        "canonicalUtterance": "횡경 111.1"
+      }
+    },
+    {
+      "id": "alias_2",
+      "category": "alias_stress",
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "canonicalUtterance": "변경이 155.5",
+      "expectedFieldName": "횡경",
+      "expectedValue": 155.5,
+      "expectedValueText": "155.5",
+      "source": "legacy_log",
+      "meta": {
+        "count": 6,
+        "canonicalUtterance": "횡경 155.5"
+      }
+    },
+    {
+      "id": "alias_3",
+      "category": "alias_stress",
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "canonicalUtterance": "변경 33.3",
+      "expectedFieldName": "횡경",
+      "expectedValue": 33.3,
+      "expectedValueText": "33.3",
+      "source": "legacy_log",
+      "meta": {
+        "count": 5,
+        "canonicalUtterance": "횡경 33.3"
+      }
+    },
+    {
+      "id": "alias_4",
+      "category": "alias_stress",
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "canonicalUtterance": "존경이 155.5",
+      "expectedFieldName": "종경",
+      "expectedValue": 155.5,
+      "expectedValueText": "155.5",
+      "source": "legacy_log",
+      "meta": {
+        "count": 5,
+        "canonicalUtterance": "종경 155.5"
+      }
+    },
+    {
+      "id": "alias_5",
+      "category": "alias_stress",
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "canonicalUtterance": "존경 188.8",
+      "expectedFieldName": "종경",
+      "expectedValue": 188.8,
+      "expectedValueText": "188.8",
+      "source": "legacy_log",
+      "meta": {
+        "count": 4,
+        "canonicalUtterance": "종경 188.8"
+      }
+    },
+    {
+      "id": "alias_6",
+      "category": "alias_stress",
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "canonicalUtterance": "존경 44.4",
+      "expectedFieldName": "종경",
+      "expectedValue": 44.4,
+      "expectedValueText": "44.4",
+      "source": "legacy_log",
+      "meta": {
+        "count": 4,
+        "canonicalUtterance": "종경 44.4"
+      }
+    },
+    {
+      "id": "alias_7",
+      "category": "alias_stress",
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "canonicalUtterance": "과실 일",
+      "expectedFieldName": "조사과실",
+      "expectedValue": 1.0,
+      "expectedValueText": "1",
+      "source": "legacy_log",
+      "meta": {
+        "count": 5,
+        "canonicalUtterance": "조사과실 1"
+      }
+    },
+    {
+      "id": "alias_8",
+      "category": "alias_stress",
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "canonicalUtterance": "과실 오",
+      "expectedFieldName": "조사과실",
+      "expectedValue": 5.0,
+      "expectedValueText": "5",
+      "source": "legacy_log",
+      "meta": {
+        "count": 4,
+        "canonicalUtterance": "조사과실 5"
+      }
+    },
+    {
+      "id": "alias_9",
+      "category": "alias_stress",
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "canonicalUtterance": "거실 사",
+      "expectedFieldName": "조사과실",
+      "expectedValue": 4.0,
+      "expectedValueText": "4",
+      "source": "legacy_log",
+      "meta": {
+        "count": 3,
+        "canonicalUtterance": "조사과실 4"
+      }
+    },
+    {
+      "id": "alias_10",
+      "category": "alias_stress",
+      "fieldKey": "treeNo",
+      "fieldName": "조사나무",
+      "canonicalUtterance": "나무 사",
+      "expectedFieldName": "조사나무",
+      "expectedValue": 4.0,
+      "expectedValueText": "4",
+      "source": "legacy_log",
+      "meta": {
+        "count": 3,
+        "canonicalUtterance": "조사나무 4"
+      }
+    },
+    {
+      "id": "remark_1",
+      "category": "remark",
+      "fieldKey": "remark",
+      "fieldName": "비고",
+      "canonicalUtterance": "비고 조기 착색",
+      "expectedFieldName": "비고",
+      "expectedValue": "조기 착색",
+      "expectedValueText": "조기 착색",
+      "source": "manual_seed",
+      "meta": {}
+    },
+    {
+      "id": "remark_2",
+      "category": "remark",
+      "fieldKey": "remark",
+      "fieldName": "비고",
+      "canonicalUtterance": "비고 수확 전 낙과 있음",
+      "expectedFieldName": "비고",
+      "expectedValue": "수확 전 낙과 있음",
+      "expectedValueText": "수확 전 낙과 있음",
+      "source": "manual_seed",
+      "meta": {}
+    },
+    {
+      "id": "remark_3",
+      "category": "remark",
+      "fieldKey": "remark",
+      "fieldName": "비고",
+      "canonicalUtterance": "비고 열과 한 개",
+      "expectedFieldName": "비고",
+      "expectedValue": "열과 한 개",
+      "expectedValueText": "열과 한 개",
+      "source": "manual_seed",
+      "meta": {}
+    }
+  ],
+  "presets": [
+    {
+      "id": "primary_46",
+      "label": "Primary Benchmark (46)",
+      "description": "iPhone 전체 벤치마크용 46개 케이스",
+      "caseIds": [
+        "core_treeNo_low",
+        "core_treeNo_median",
+        "core_treeNo_high",
+        "core_fruitNo_low",
+        "core_fruitNo_median",
+        "core_fruitNo_high",
+        "core_width_low",
+        "core_width_median",
+        "core_width_high",
+        "core_height_low",
+        "core_height_median",
+        "core_height_high",
+        "core_fruitWeight_low",
+        "core_fruitWeight_median",
+        "core_fruitWeight_high",
+        "core_peelWeight_low",
+        "core_peelWeight_median",
+        "core_peelWeight_high",
+        "core_peelThicknessX4_low",
+        "core_peelThicknessX4_median",
+        "core_peelThicknessX4_high",
+        "core_brix_low",
+        "core_brix_median",
+        "core_brix_high",
+        "core_titration_low",
+        "core_titration_median",
+        "core_titration_high",
+        "core_coloration_low",
+        "core_coloration_median",
+        "core_coloration_high",
+        "core_nondestructive_low",
+        "core_nondestructive_median",
+        "core_nondestructive_high",
+        "alias_1",
+        "alias_2",
+        "alias_3",
+        "alias_4",
+        "alias_5",
+        "alias_6",
+        "alias_7",
+        "alias_8",
+        "alias_9",
+        "alias_10",
+        "remark_1",
+        "remark_2",
+        "remark_3"
+      ]
+    },
+    {
+      "id": "smoke_10",
+      "label": "Compatibility Smoke (10)",
+      "description": "설치/마이크/기본 인식 확인용 10개 케이스",
+      "caseIds": [
+        "core_treeNo_low",
+        "core_fruitNo_median",
+        "core_width_median",
+        "core_height_median",
+        "core_fruitWeight_median",
+        "core_titration_median",
+        "core_coloration_median",
+        "alias_1",
+        "alias_4",
+        "remark_1"
+      ]
+    },
+    {
+      "id": "secondary_20",
+      "label": "Secondary Validation (20)",
+      "description": "Android/노트북 축약 검증용 20개 케이스",
+      "caseIds": [
+        "core_treeNo_low",
+        "core_treeNo_median",
+        "core_treeNo_high",
+        "core_fruitNo_low",
+        "core_fruitNo_median",
+        "core_fruitNo_high",
+        "core_width_low",
+        "core_width_median",
+        "core_width_high",
+        "core_height_low",
+        "core_height_median",
+        "core_height_high",
+        "alias_1",
+        "alias_2",
+        "alias_3",
+        "alias_4",
+        "alias_5",
+        "alias_6",
+        "remark_1",
+        "remark_2"
+      ]
+    }
+  ]
+}

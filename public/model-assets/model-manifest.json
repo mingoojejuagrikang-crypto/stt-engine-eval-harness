@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-04-23T00:00:00.000Z",
+  "engines": {
+    "sherpa": {
+      "installed": false,
+      "assetBase": "./model-assets/sherpa",
+      "requiredFiles": [
+        "sherpa-onnx-asr.js",
+        "sherpa-onnx-wasm-main-vad-asr.js",
+        "sherpa-onnx-wasm-main-vad-asr.wasm",
+        "sherpa-onnx-wasm-main-vad-asr.data"
+      ],
+      "runtimeMode": "offline_moonshine_v2_tiny_ko",
+      "notes": "공식 prebuilt Korean Moonshine v2 tiny VAD+ASR wasm pack을 사용합니다. 저장소에는 바이너리를 포함하지 않으며, prepare_models.py 실행 시 다운로드됩니다.",
+      "downloadedFiles": []
+    },
+    "vosk": {
+      "installed": false,
+      "modelUrl": "./model-assets/vosk/vosk-model-small-ko-0.22.tar.gz",
+      "notes": "vosk-browser용 tar.gz 모델은 저장소에 포함하지 않으며, prepare_models.py 실행 시 다운로드됩니다."
+    },
+    "openai": {
+      "installed": true,
+      "notes": "직접 호출 테스트 빌드. API 키는 사용자가 입력합니다."
+    }
+  }
+}

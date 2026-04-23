@@ -1,0 +1,18 @@
+{
+  "name": "STT Engine Eval Harness",
+  "short_name": "STT Eval",
+  "description": "음성인식 엔진 선정용 정확도/속도 비교 PWA 테스트 하네스",
+  "lang": "ko",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f6efe2",
+  "theme_color": "#f6efe2",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

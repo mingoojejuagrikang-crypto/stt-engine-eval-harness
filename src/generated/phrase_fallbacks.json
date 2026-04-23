@@ -1,0 +1,554 @@
+{
+  "generatedAt": "2026-04-23T03:02:34.634458Z",
+  "workbookPath": "/Users/kangmingoo/Downloads/2025_노지감귤 생육데이터.xlsx",
+  "legacyZipPaths": [
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 4.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21.zip"
+  ],
+  "entries": [
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경이 111.1",
+      "expectedValue": "111.1",
+      "canonicalUtterance": "횡경 111.1",
+      "source": "legacy_log",
+      "count": 6
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경이 155.5",
+      "expectedValue": "155.5",
+      "canonicalUtterance": "횡경 155.5",
+      "source": "legacy_log",
+      "count": 6
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "과실 일",
+      "expectedValue": "1",
+      "canonicalUtterance": "조사과실 1",
+      "source": "legacy_log",
+      "count": 5
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경이 155.5",
+      "expectedValue": "155.5",
+      "canonicalUtterance": "종경 155.5",
+      "source": "legacy_log",
+      "count": 5
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 33.3",
+      "expectedValue": "33.3",
+      "canonicalUtterance": "횡경 33.3",
+      "source": "legacy_log",
+      "count": 5
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경이 133.3",
+      "expectedValue": "133.3",
+      "canonicalUtterance": "횡경 133.3",
+      "source": "legacy_log",
+      "count": 5
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "과실 오",
+      "expectedValue": "5",
+      "canonicalUtterance": "조사과실 5",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 188.8",
+      "expectedValue": "188.8",
+      "canonicalUtterance": "종경 188.8",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 44.4",
+      "expectedValue": "44.4",
+      "canonicalUtterance": "종경 44.4",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 66.6",
+      "expectedValue": "66.6",
+      "canonicalUtterance": "종경 66.6",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경이 12.2",
+      "expectedValue": "12.2",
+      "canonicalUtterance": "종경 12.2",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 111.1",
+      "expectedValue": "111.1",
+      "canonicalUtterance": "횡경 111.1",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 122.2",
+      "expectedValue": "122.2",
+      "canonicalUtterance": "횡경 122.2",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 144.4",
+      "expectedValue": "144.4",
+      "canonicalUtterance": "횡경 144.4",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 188.8",
+      "expectedValue": "188.8",
+      "canonicalUtterance": "횡경 188.8",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 211.1",
+      "expectedValue": "211.1",
+      "canonicalUtterance": "횡경 211.1",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 55.5",
+      "expectedValue": "55.5",
+      "canonicalUtterance": "횡경 55.5",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 88.8",
+      "expectedValue": "88.8",
+      "canonicalUtterance": "횡경 88.8",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경백",
+      "expectedValue": "100",
+      "canonicalUtterance": "횡경 100",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경이 144.4",
+      "expectedValue": "144.4",
+      "canonicalUtterance": "횡경 144.4",
+      "source": "legacy_log",
+      "count": 4
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "거실 사",
+      "expectedValue": "4",
+      "canonicalUtterance": "조사과실 4",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "거실 삼",
+      "expectedValue": "3",
+      "canonicalUtterance": "조사과실 3",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "과실 삼",
+      "expectedValue": "3",
+      "canonicalUtterance": "조사과실 3",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "과실이",
+      "expectedValue": "2",
+      "canonicalUtterance": "조사과실 2",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 111.1",
+      "expectedValue": "111.1",
+      "canonicalUtterance": "종경 111.1",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 122.2",
+      "expectedValue": "122.2",
+      "canonicalUtterance": "종경 122.2",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 199.9",
+      "expectedValue": "199.9",
+      "canonicalUtterance": "종경 199.9",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 33.3",
+      "expectedValue": "33.3",
+      "canonicalUtterance": "종경 33.3",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 55.5",
+      "expectedValue": "55.5",
+      "canonicalUtterance": "종경 55.5",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 77.7",
+      "expectedValue": "77.7",
+      "canonicalUtterance": "종경 77.7",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 88.8",
+      "expectedValue": "88.8",
+      "canonicalUtterance": "종경 88.8",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경이 100",
+      "expectedValue": "100",
+      "canonicalUtterance": "종경 100",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경이 122.2",
+      "expectedValue": "122.2",
+      "canonicalUtterance": "종경 122.2",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "treeNo",
+      "fieldName": "조사나무",
+      "phrase": "나무 고",
+      "expectedValue": "",
+      "canonicalUtterance": "조사나무",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "treeNo",
+      "fieldName": "조사나무",
+      "phrase": "나무 사",
+      "expectedValue": "4",
+      "canonicalUtterance": "조사나무 4",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "treeNo",
+      "fieldName": "조사나무",
+      "phrase": "나무 삼",
+      "expectedValue": "3",
+      "canonicalUtterance": "조사나무 3",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 11.1",
+      "expectedValue": "11.1",
+      "canonicalUtterance": "횡경 11.1",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 44.4",
+      "expectedValue": "44.4",
+      "canonicalUtterance": "횡경 44.4",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경 77.7",
+      "expectedValue": "77.7",
+      "canonicalUtterance": "횡경 77.7",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "phrase": "변경이 122.2",
+      "expectedValue": "122.2",
+      "canonicalUtterance": "횡경 122.2",
+      "source": "legacy_log",
+      "count": 3
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "거실 일",
+      "expectedValue": "1",
+      "canonicalUtterance": "조사과실 1",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "거실이",
+      "expectedValue": "2",
+      "canonicalUtterance": "조사과실 2",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "조사 과실 일",
+      "expectedValue": "1",
+      "canonicalUtterance": "조사과실 1",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "phrase": "조사 과실이",
+      "expectedValue": "2",
+      "canonicalUtterance": "조사과실 2",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "200",
+      "expectedValue": "200",
+      "canonicalUtterance": "종경 200",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "222.2",
+      "expectedValue": "222.2",
+      "canonicalUtterance": "종경 222.2",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "244.4",
+      "expectedValue": "244.4",
+      "canonicalUtterance": "종경 244.4",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "동경 122.2",
+      "expectedValue": "122.2",
+      "canonicalUtterance": "종경 122.2",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 100",
+      "expectedValue": "100",
+      "canonicalUtterance": "종경 100",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 11.1",
+      "expectedValue": "11.1",
+      "canonicalUtterance": "종경 11.1",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 133.3",
+      "expectedValue": "133.3",
+      "canonicalUtterance": "종경 133.3",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 144.4",
+      "expectedValue": "144.4",
+      "canonicalUtterance": "종경 144.4",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 166.6",
+      "expectedValue": "166.6",
+      "canonicalUtterance": "종경 166.6",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 177.7",
+      "expectedValue": "177.7",
+      "canonicalUtterance": "종경 177.7",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 211.1",
+      "expectedValue": "211.1",
+      "canonicalUtterance": "종경 211.1",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경 99.9",
+      "expectedValue": "99.9",
+      "canonicalUtterance": "종경 99.9",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경이 133.3",
+      "expectedValue": "133.3",
+      "canonicalUtterance": "종경 133.3",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경이 144.4",
+      "expectedValue": "144.4",
+      "canonicalUtterance": "종경 144.4",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "phrase": "존경이 166.6",
+      "expectedValue": "166.6",
+      "canonicalUtterance": "종경 166.6",
+      "source": "legacy_log",
+      "count": 2
+    },
+    {
+      "fieldKey": "treeNo",
+      "fieldName": "조사나무",
+      "phrase": "나무 위",
+      "expectedValue": "",
+      "canonicalUtterance": "조사나무",
+      "source": "legacy_log",
+      "count": 2
+    }
+  ]
+}

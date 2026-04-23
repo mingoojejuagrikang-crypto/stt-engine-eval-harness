@@ -1,0 +1,178 @@
+{
+  "generatedAt": "2026-04-23T03:02:34.634458Z",
+  "workbookPath": "/Users/kangmingoo/Downloads/2025_노지감귤 생육데이터.xlsx",
+  "legacyZipPaths": [
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-17 4.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-20.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21 2.zip",
+    "/Users/kangmingoo/Downloads/voice-logs-2026-04-21.zip"
+  ],
+  "entries": [
+    {
+      "fieldKey": "treeNo",
+      "fieldName": "조사나무",
+      "aliases": [
+        "조사 나무",
+        "나무 위",
+        "나무 이",
+        "나무 일",
+        "나무 삼",
+        "나무 고",
+        "나무 사",
+        "교산 나무 길",
+        "또 다 나무 삼",
+        "부산 나무 보",
+        "나무 길",
+        "나무 유 과실 일",
+        "나무 오",
+        "조사 나무 길",
+        "조사 나무 이",
+        "또 사 나무 삼",
+        "저 사 나무 사",
+        "1,000,000,000,004 나무 오",
+        "나무 힐",
+        "나누기"
+      ]
+    },
+    {
+      "fieldKey": "fruitNo",
+      "fieldName": "조사과실",
+      "aliases": [
+        "조사 과실",
+        "거실",
+        "과실 오",
+        "과실 일",
+        "과실 사",
+        "거실 삼",
+        "거실 사",
+        "과실 삼",
+        "과실이",
+        "거실 일",
+        "조사 과실 일",
+        "조사 과실이",
+        "거실이",
+        "과실 상",
+        "1,000,000,000,000,000,011.1",
+        "거실로",
+        "과실 육",
+        "거실 칠",
+        "거실 팔",
+        "거실 구"
+      ]
+    },
+    {
+      "fieldKey": "width",
+      "fieldName": "횡경",
+      "aliases": [
+        "횡 경",
+        "변경",
+        "변경이",
+        "형경",
+        "행경",
+        "변경이 111.1",
+        "변경이 155.5",
+        "변경 33.3",
+        "변경이 133.3",
+        "변경 55.5",
+        "변경 88.8",
+        "변경백",
+        "변경 111.1",
+        "변경 122.2",
+        "변경 144.4",
+        "변경 188.8",
+        "변경이 144.4",
+        "변경 211.1",
+        "변경 44.4",
+        "변경 11.1"
+      ]
+    },
+    {
+      "fieldKey": "height",
+      "fieldName": "종경",
+      "aliases": [
+        "종 경",
+        "존경",
+        "존경이",
+        "동경",
+        "정경",
+        "존경이 155.5",
+        "존경 66.6",
+        "존경 188.8",
+        "존경이 12.2",
+        "존경 44.4",
+        "존경 33.3",
+        "존경 55.5",
+        "존경 77.7",
+        "존경 88.8",
+        "존경 111.1",
+        "존경 199.9",
+        "존경이 100",
+        "존경이 122.2",
+        "존경 122.2",
+        "존경 11.1"
+      ]
+    },
+    {
+      "fieldKey": "fruitWeight",
+      "fieldName": "과중",
+      "aliases": [
+        "과 중"
+      ]
+    },
+    {
+      "fieldKey": "peelWeight",
+      "fieldName": "과피중",
+      "aliases": [
+        "과피 중"
+      ]
+    },
+    {
+      "fieldKey": "peelThicknessX4",
+      "fieldName": "과피두께x4",
+      "aliases": [
+        "과피 두께 엑스포",
+        "과피 두께 사배",
+        "과피 두께 네 배"
+      ]
+    },
+    {
+      "fieldKey": "brix",
+      "fieldName": "당도",
+      "aliases": [
+        "당 도"
+      ]
+    },
+    {
+      "fieldKey": "titration",
+      "fieldName": "적정",
+      "aliases": [
+        "적 정"
+      ]
+    },
+    {
+      "fieldKey": "coloration",
+      "fieldName": "착색",
+      "aliases": [
+        "착 색"
+      ]
+    },
+    {
+      "fieldKey": "nondestructive",
+      "fieldName": "비파괴",
+      "aliases": [
+        "비 파괴"
+      ]
+    },
+    {
+      "fieldKey": "remark",
+      "fieldName": "비고",
+      "aliases": [
+        "비 고",
+        "그리고",
+        "비고 응애 귤 글 라방"
+      ]
+    }
+  ]
+}
