@@ -201,6 +201,27 @@ npm install
 npm run dev
 ```
 
+앱 안에는 아래 탭이 있습니다.
+
+- `테스트 방법`: 실행 순서와 권장 기기 순서를 확인
+- `테스트 실행`: 엔진 선택, preset 선택, 시작/정지
+- `로그`: 최근 로그와 실패 케이스, export
+- `통계`: 엔진별 비교 통계와 추천 결과
+
+## smoke 점검
+
+로컬 preview나 배포 URL을 모바일 해상도로 빠르게 눌러보려면 아래 스크립트를 사용할 수 있습니다.
+
+```bash
+cd /Users/kangmingoo/workspace_ai_codex/projects/test_STT_to_TTS
+npm run smoke:local
+```
+
+```bash
+cd /Users/kangmingoo/workspace_ai_codex/projects/test_STT_to_TTS
+npm run smoke:pages
+```
+
 ## 로그와 리포트
 
 - 런 로그는 IndexedDB에 저장

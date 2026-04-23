@@ -236,8 +236,15 @@ export function evaluateTranscript(
     assisted: false,
   });
 
-  const candidateResults = [rawTranscript, ...alternatives]
-    .filter(Boolean)
+  const assistedCandidates = [rawTranscript, ...alternatives]
+    .map((candidate) => candidate.trim())
+    .filter((candidate) => candidate.length > 0);
+
+  if (assistedCandidates.length === 0) {
+    assistedCandidates.push("");
+  }
+
+  const candidateResults = assistedCandidates
     .map((candidate, index) =>
       scoreParse(
         parseSingleCandidate(candidate, index, {
@@ -255,4 +262,3 @@ export function evaluateTranscript(
     assisted: chooseBestResult(candidateResults),
   };
 }
-
